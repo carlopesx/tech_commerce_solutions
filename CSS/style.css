@@ -1,0 +1,107 @@
+
+/* RESET BÁSICO */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    background-color: #111;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.3s;
+}
+
+/* HERO SECTION */
+.hero{
+    height: 90vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.7)
+    ),
+
+    url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070');
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* TÍTULOS */
+h1, h2, h4{
+    font-weight: bold;
+}
+
+/* CARDS */
+.card{
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+/* IMAGENS DOS PRODUTOS */
+.card img{
+    height: 200px;
+    object-fit: cover;
+}
+
+/* BOTÕES */
+.btn{
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    margin-top: 50px;
+}
+
+/* DARK MODE */
+.dark-mode{
+    background-color: #f5f5f5;
+    color: #111;
+}
+
+.dark-mode .card{
+    background-color: white !important;
+    color: black !important;
+}
+
+.dark-mode .navbar{
+    background-color: #222 !important;
+}
+
+.dark-mode footer{
+    background-color: #222 !important;
+}
+
+/* RESPONSIVIDADE */
+@media(max-width: 768px){
+
+    .hero{
+        height: 70vh;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .card{
+        margin-bottom: 20px;
+    }
+
+}
